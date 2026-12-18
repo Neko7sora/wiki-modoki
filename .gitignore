@@ -18,3 +18,5 @@ node_modules
 # https://yarnpkg.com/getting-started/qa#which-files-should-be-gitignored
 /.yarn/*
 install-state.gz
+.cache/
+.venv/

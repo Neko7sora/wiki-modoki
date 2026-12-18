@@ -1,3 +1,5 @@
+# 記法サンプル
+
 !!! note
 
     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla et euismod
