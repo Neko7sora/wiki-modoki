@@ -20,3 +20,5 @@ node_modules
 install-state.gz
 .cache/
 .venv/
+
+.cloudflare/

@@ -1,0 +1,12 @@
+{
+  "name": "wiki-modoki",
+  "private": true,
+  "scripts": {
+    "build": "zensical build --clean",
+    "deploy": "npm run build && cf deploy ./site"
+  },
+  "devDependencies": {
+    "cf": "1.1.0"
+  },
+  "type": "module"
+}
