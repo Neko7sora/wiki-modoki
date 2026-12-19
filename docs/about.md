@@ -1,7 +1,3 @@
----
-hide:
----
-
 # Wiki-modoki について
 
 GitHub の機能をできる限り活用してWikiを構築するために開発されたものです。
@@ -57,6 +53,5 @@ GitHub の機能をできる限り活用してWikiを構築するために開発
 - :fontawesome-brands-internet-explorer: **Internet Explorer** - サポートしません。
 
 ## コミュニティ
-GitHubのディスカッション機能を使っています。
 
-https://github.com/Neko7sora/wiki-modoki/discussions
+質問や改善案は [GitHub Discussions](https://github.com/Neko7sora/wiki-modoki/discussions) に投稿できます。

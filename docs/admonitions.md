@@ -1,27 +1,67 @@
 # 記法サンプル
 
-!!! note
+各節の最初のコードブロックを Markdown ファイルに貼り付けると、その下の表示例を再現できます。
 
-    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla et euismod
-    nulla. Curabitur feugiat, tortor non consequat finibus, justo purus auctor
-    massa, nec semper lorem quam in massa.
+## 注記
 
+見出しの下に空行を入れ、本文の先頭に半角スペースを 4 つ入れます。
 
-``` py
-import tensorflow as tf
+```markdown
+!!! note "プレビューの更新"
+
+    記事を保存すると、プレビューが自動で更新されます。
 ```
 
-| Method      | Description                          |
-| ----------- | ------------------------------------ |
-| `GET`       | :material-check:     Fetch resource  |
-| `PUT`       | :material-check-all: Update resource |
-| `DELETE`    | :material-close:     Delete resource |
+!!! note "プレビューの更新"
 
-``` mermaid
+    記事を保存すると、プレビューが自動で更新されます。
+
+## コード
+
+開始行に言語名を指定すると、構文に応じて色が付きます。
+
+````markdown
+```python
+print("こんにちは、Wiki-modoki！")
+```
+````
+
+```python
+print("こんにちは、Wiki-modoki！")
+```
+
+## 表とアイコン
+
+縦線で列を区切ります。セルの中でもアイコンやリンクを使えます。
+
+```markdown
+| 作業 | 状態 |
+| --- | --- |
+| [ホーム](index.md)の確認 | :material-check: 完了 |
+| 記事の追加 | :material-pencil: 作業中 |
+```
+
+| 作業 | 状態 |
+| --- | --- |
+| [ホーム](index.md)の確認 | :material-check: 完了 |
+| 記事の追加 | :material-pencil: 作業中 |
+
+## フローチャート
+
+`mermaid` で図を描けます。`LR` は左から右、`TD` は上から下に図を配置します。
+
+````markdown
+```mermaid
 graph LR
-  A[Start] --> B{Error?};
-  B -->|Yes| C[Hmm...];
-  C --> D[Debug];
-  D --> B;
-  B ---->|No| E[Yay!];
+  A[記事を書く] --> B{表示を確認}
+  B -->|修正あり| A
+  B -->|問題なし| C[公開する]
+```
+````
+
+```mermaid
+graph LR
+  A[記事を書く] --> B{表示を確認}
+  B -->|修正あり| A
+  B -->|問題なし| C[公開する]
 ```
